@@ -7,7 +7,7 @@ Public download mirror for **AEGIS Audit 0.1.0**. The source repository is priva
 | Download | File | Size | SHA-256 |
 |---|---|---|---|
 | **AEGIS Studio** (recommended) | [`AEGIS-Studio-Setup-0.1.0.exe`](https://github.com/MoetazDhahri/AEGIS-downloads/releases/download/v0.1.0/AEGIS-Studio-Setup-0.1.0.exe) | 49.2 MB | `4da49eea…` |
-| **Command line** | [`aegis-0.1.0-windows-x64.exe`](https://github.com/MoetazDhahri/AEGIS-downloads/releases/download/v0.1.0/aegis-0.1.0-windows-x64.exe) | 26.7 MB | `ae915d54…` |
+| **Command line** | [`aegis.exe`](https://github.com/MoetazDhahri/AEGIS-downloads/releases/download/v0.1.0/aegis.exe) | 26.7 MB | `ae915d54…` |
 | **VS Code extension** | [`aegis-audit-0.1.0.vsix`](https://github.com/MoetazDhahri/AEGIS-downloads/releases/download/v0.1.0/aegis-audit-0.1.0.vsix) | 9 KB | `9f22ec8e…` |
 
 Full hashes: [`checksums.txt`](https://github.com/MoetazDhahri/AEGIS-downloads/releases/download/v0.1.0/checksums.txt).
@@ -21,7 +21,7 @@ Full hashes: [`checksums.txt`](https://github.com/MoetazDhahri/AEGIS-downloads/r
 Verify a download before running it:
 
 ```powershell
-Get-FileHash .\aegis-0.1.0-windows-x64.exe -Algorithm SHA256
+Get-FileHash .\aegis.exe -Algorithm SHA256
 ```
 
 The builds are **not code-signed**, so Windows SmartScreen may warn. Windows may also flag unsigned one-file PyInstaller executables; the SHA-256 is the verification path.
